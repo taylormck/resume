@@ -77,6 +77,7 @@
     "Slang",
     "Java",
     "Python",
+    "SQL",
   ))
 
   = Front End
@@ -88,14 +89,9 @@
     "Next.js",
     "Create React App",
     "Redux",
-    "Webpack",
     "Node",
-    "Deno",
-    "Bun",
     "Express",
-    "Hapi",
     "Vite",
-    "Leptos",
     "Material UI",
     "Ant Design",
     "TailwindCSS",
@@ -118,9 +114,10 @@
   #item-pills((
     "Node",
     "Bun",
-    "Deno",
+    "Templ",
     "Leptos",
     "Axum",
+    "Webpack",
     "Django",
     "Knex.js",
     "Sequelize",
@@ -216,6 +213,8 @@
   - Developed and led organization-wide internal technical training courses on core infrastructure (e.g., building
     tools such as an HTTP server, Redis, SQLite, all from scratch), deepening the developers' understanding of tool
     internals and improving debugging capabilities.
+  - Oversaw project to port older Django API into Go. Dramatically reduced
+    operational costs by running the new service in fewer and smaller instances.
 
   / Tech stack: Python/Django, Go, Rust/Leptos, TypeScript/Vue, AWS
 ]
